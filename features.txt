@@ -1,2 +1,4 @@
-Initial proposed features:-\n User authentication\n- Data storage
+Initial proposed features:
+- User authentication
+- Data storage
 - Reporting module
